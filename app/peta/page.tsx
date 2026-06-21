@@ -152,7 +152,7 @@ export default function PetaPage() {
       <div className="max-w-7xl mx-auto">
         <div className="flex gap-6">
           {/* Left Sidebar */}
-          <div className="w-64 flex-shrink-0">
+          <div className="w-64 shrink-0">
             <Card className="bg-white border-gray-200 sticky top-6">
               <CardHeader className="pb-3">
                 <CardTitle className="text-sm flex items-center justify-between">

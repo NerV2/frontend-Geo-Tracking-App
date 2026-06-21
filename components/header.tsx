@@ -87,7 +87,7 @@ export function Header() {
 
           {/* User Profile Dropdown */}
           <DropdownMenu>
-            <DropdownMenuTrigger asChild>
+            <DropdownMenuTrigger render={
               <button className="flex items-center gap-2 px-3 py-1.5 rounded-lg hover:bg-gray-100 transition-colors">
                 <Avatar className="h-8 w-8">
                   <AvatarImage src="https://api.dicebear.com/7.x/avataaars/svg?seed=admin" />
@@ -96,7 +96,7 @@ export function Header() {
                 <span className="text-sm font-medium text-gray-700">Admin</span>
                 <ChevronDown className="w-4 h-4 text-gray-500" />
               </button>
-            </DropdownMenuTrigger>
+            }/>
             <DropdownMenuContent align="end" className="w-56">
               <DropdownMenuItem>
                 <Settings className="mr-2 h-4 w-4" />
